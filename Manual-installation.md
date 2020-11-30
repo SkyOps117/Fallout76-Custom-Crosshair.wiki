@@ -1,4 +1,4 @@
-1. Download the latest released .Ba2
+1. Download the latest released Ba2
 
    This will make sure you are up to date with Fallout76.
 
